@@ -1,81 +1,67 @@
 # Angel Ndeze Maombi
 
-### Professional Pilot | CFI & CFII | Multi-Engine & Instrument
+**Professional Pilot · CFI & CFII · Multi-Engine & Instrument**
 
-FAA-certified professional pilot with experience in single-engine and multi-engine flight operations, instrument training, flight dispatch, FBO customer service, and aviation safety. Authorized to work in the United States with an American Green Card.
+FAA-certified commercial pilot and flight instructor based at Crystal River Airport, Florida. Experienced in single-engine and multi-engine flight operations, instrument training, flight dispatch, FBO operations, and aviation safety. Authorized to work in the United States (Permanent Resident).
 
-## Certifications
+---
 
-- **Commercial Pilot — Multi-Engine Land, Instrument**
-- **Commercial Pilot — Single-Engine Land, Instrument**
-- **Certified Flight Instructor (CFI)**
+## Certifications & Ratings
+
 - **Certified Flight Instructor — Instrument (CFII)**
-- **FAA Second-Class Medical — No Limitations**
+- **Certified Flight Instructor (CFI)**
+- **Commercial Pilot — Multi-Engine Land, Instrument (AMEL)**
+- **Commercial Pilot — Single-Engine Land, Instrument (ASEL)**
+- **FAA Second-Class Medical** (No Limitations)
 
-## Flight Experience
+---
+
+## Flight Log
 
 | Category | Hours |
-|---|---:|
-| Total Flight Time | 380.90 |
-| Pilot in Command | 293.5 |
+| --- | ---: |
+| Total Flight Time | 380.9 |
+| Pilot-in-Command | 293.5 |
 | Multi-Engine | 13.4 |
 | EFIS Glass Cockpit | 6.9 |
 
-### Aircraft
+---
 
-- Beechcraft BE76 Duchess — Multi-Engine IFR Trainer
-- Piper PA28 Warrior III — Advanced Single-Engine
-- Cessna C182RG Skylane — Advanced Single-Engine
-- Cessna C172N/M/S/P Skyhawk — Single-Engine
+## Aircraft Flown
 
-## Recent Training
+- **Beechcraft BE76 Duchess** — Multi-Engine IFR Trainer
+- **Piper PA28 Warrior III** — Advanced Single-Engine
+- **Cessna C182RG Skylane** — Advanced Single-Engine Retractable
+- **Cessna C172N/M/S/P Skyhawk** — Single-Engine Trainer
+
+---
+
+## Training & Education
 
 | Date | Qualification | Organization |
-|---|---|---|
-| Jun 2011 | FAA CFII — Certified Flight Instructor Instrument | Crystal Aero Group, Inc. |
+| --- | --- | --- |
 | Oct 2023 | FAA CFI — Certified Flight Instructor | Crystal Aero Group, Inc. |
 | Aug 2023 | FAA AMEL — Multi-Engine Instrument Rating | Crystal Aero Group, Inc. |
 | Jul 2023 | FAA CPL — Commercial Pilot License | Crystal Aero Group, Inc. |
-| Oct 2023 | Professional Pilot Training | Crystal Aero Group, Inc. |
+| 2023 | Professional Pilot Training (FAA) | Crystal Aero Group, Inc. |
+| 2022 | Private Pilot License | Kenya Aeronautical College |
+| 2018 | High School Diploma | École du Cinquantenaire |
+
+---
 
 ## Experience
 
-### Fixed Base Operator (FBO) Assistant
-**Crystal River Airport | Crystal River, Florida**
+- **Fixed Base Operator (FBO) Assistant** — Crystal River Airport, Florida
+  Customer service, aircraft handling, ramp safety, and daily FBO administration.
+- **Flight Dispatcher** — Echo Flight / D.A.C. Aviation, Goma, DRC
+  Fuel calculations, pilot flight briefing packages, and regional/international dispatch support.
+- **Business Development & Marketing Lead** — Manas Company, Goma, DRC
+  Budget management, marketing campaigns, and growth initiatives.
+- **Park Ranger** — Virunga National Park, Rutshuru, DRC
+  Visitor education, public safety patrols, and environmental conservation observations.
 
-- Support daily FBO operations through customer service, aircraft handling, ramp safety, and administrative support.
+---
 
-### Park Ranger
-**Virunga National Park | Rutshuru, DRC**
+## Community
 
-- Delivered educational programs for visitors.
-- Conducted patrols to protect public safety and natural resources.
-- Maintained detailed environmental observations to support conservation efforts.
-
-### Business Development & Marketing Lead
-**Manas Company | Goma, DRC**
-
-- Managed budgets and supported business expansion.
-- Developed marketing campaigns to improve brand visibility and revenue growth.
-- Promoted innovation and strengthened company growth initiatives.
-
-### Flight Dispatcher
-**Echo Flight / D.A.C. Aviation | Goma, DRC**
-
-- Calculated fuel requirements for safe and efficient aircraft operations.
-- Prepared flight briefing packages for pilots.
-- Supported secure flight operations across regional and international routes.
-
-## Education
-
-- **Professional Pilot Training — FAA** | Crystal Aero Group, Inc. | 2023
-- **Private Pilot License — Kenya** | Kenya Aeronautical College | 2022
-- **High School Diploma** | École du Cinquantenaire | 2018
-
-## Interests & Community
-
-- Aviation and flight instruction
-- Outdoors, beaches, and fitness
-- Reading and sunset walks
-- Volunteering at 99s events
-- International Organization of Women Pilots
+- International Organization of Women Pilots (The 99s) — Volunteer
