@@ -2,14 +2,6 @@
 
 ### Professional Pilot | CFI & CFII | Multi-Engine & Instrument
 
-<p>
-  <a href="mailto:angelndeze9@gmail.com">angelndeze9@gmail.com</a>
-  &nbsp;&bull;&nbsp;
-  <a href="tel:+18582040206">858-204-0206</a>
-  &nbsp;&bull;&nbsp;
-  Crystal River, Florida 34429
-</p>
-
 FAA-certified professional pilot with experience in single-engine and multi-engine flight operations, instrument training, flight dispatch, FBO customer service, and aviation safety. Authorized to work in the United States with an American Green Card.
 
 ## Certifications
